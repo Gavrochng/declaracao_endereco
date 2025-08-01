@@ -62,6 +62,7 @@ def gerar():
     rua2 = request.form.get('rua2')
     numero2 = request.form.get('numero2')
     bairro2 = request.form.get('bairro2')
+    cep2 = request.form.get('cep2')
     cidade2 = request.form.get('cidade2')
 
     rualocacao = request.form.get('rualocacao')
@@ -79,6 +80,7 @@ def gerar():
     duracaoextenso = request.form.get('duracaoextenso')
     fimdalocacao = request.form.get('fimdalocacao')
 
+    cidadeassinatura = request.form.get('cidadeassinatura')
     dataassinatura = request.form.get('dataassinatura')
     nomeassinatura = request.form.get('nomeassinatura')
     nomeassinatura2 = request.form.get('nomeassinatura2')
@@ -103,6 +105,7 @@ def gerar():
         '{{rua2}}': rua2,
         '{{numero2}}': numero2,
         '{{bairro2}}': bairro2,
+        '{{cep2}}': cep2,
         '{{cidade2}}': cidade2,
 
         '{{rualocacao}}': rualocacao,
@@ -120,6 +123,7 @@ def gerar():
         '{{duracaoextenso}}': duracaoextenso,
         '{{fimdalocacao}}': fimdalocacao,
 
+        '{{cidadeassinatura}}': cidadeassinatura,
         '{{dataassinatura}}': dataassinatura,
         '{{nomeassinatura}}': nomeassinatura,
         '{{nomeassinatura2}}': nomeassinatura2

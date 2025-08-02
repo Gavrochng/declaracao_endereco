@@ -44,93 +44,37 @@ def gerar():
 
     # --- coleta de dados do formulário ---
     nome = request.form.get('nome')
-    estadocivil = request.form.get('estadocivil')
-    profissao = request.form.get('profissao')
-    rg = request.form.get('rg')
     cpf = request.form.get('cpf')
-    rua = request.form.get('rua')
-    numero = request.form.get('numero')
-    bairro = request.form.get('bairro')
-    cep = request.form.get('cep')
-    cidade = request.form.get('cidade')
 
     nome2 = request.form.get('nome2')
-    estadocivil2 = request.form.get('estadocivil2')
-    profissao2 = request.form.get('profissao2')
-    rg2 = request.form.get('rg2')
     cpf2 = request.form.get('cpf2')
     rua2 = request.form.get('rua2')
     numero2 = request.form.get('numero2')
     bairro2 = request.form.get('bairro2')
-    cep2 = request.form.get('cep2')
     cidade2 = request.form.get('cidade2')
-
-    rualocacao = request.form.get('rualocacao')
-    numerolocacao = request.form.get('numerolocacao')
-    bairrolocacao = request.form.get('bairrolocacao')
-    ceplocacao = request.form.get('ceplocacao')
-    cidadelocacao = request.form.get('cidadelocacao')
-
-    preco = request.form.get('preco')
-    precoextenso = request.form.get('precoextenso')
-    diadopagamento = request.form.get('diadopagamento')
-
-    niciodalocacao = request.form.get('niciodalocacao')
-    duracaolocacao = request.form.get('duracaolocacao')
-    duracaoextenso = request.form.get('duracaoextenso')
-    fimdalocacao = request.form.get('fimdalocacao')
 
     cidadeassinatura = request.form.get('cidadeassinatura')
     dataassinatura = request.form.get('dataassinatura')
     nomeassinatura = request.form.get('nomeassinatura')
-    nomeassinatura2 = request.form.get('nomeassinatura2')
 
     campos = {
         '{{nome}}': nome,
-        '{{estadocivil}}': estadocivil,
-        '{{profissao}}': profissao,
-        '{{rg}}': rg,
         '{{cpf}}': cpf,
-        '{{rua}}': rua,
-        '{{numero}}': numero,
-        '{{bairro}}': bairro,
-        '{{cep}}': cep,
-        '{{cidade}}': cidade,
 
         '{{nome2}}': nome2,
-        '{{estadocivil2}}': estadocivil2,
-        '{{profissao2}}': profissao2,
-        '{{rg2}}': rg2,
         '{{cpf2}}': cpf2,
         '{{rua2}}': rua2,
         '{{numero2}}': numero2,
         '{{bairro2}}': bairro2,
-        '{{cep2}}': cep2,
         '{{cidade2}}': cidade2,
-
-        '{{rualocacao}}': rualocacao,
-        '{{numerolocacao}}': numerolocacao,
-        '{{bairrolocacao}}': bairrolocacao,
-        '{{ceplocacao}}': ceplocacao,
-        '{{cidadelocacao}}': cidadelocacao,
-
-        '{{preco}}': preco,
-        '{{precoextenso}}': precoextenso,
-        '{{diadopagamento}}': diadopagamento,
-
-        '{{niciodalocacao}}': niciodalocacao,
-        '{{duracaolocacao}}': duracaolocacao,
-        '{{duracaoextenso}}': duracaoextenso,
-        '{{fimdalocacao}}': fimdalocacao,
 
         '{{cidadeassinatura}}': cidadeassinatura,
         '{{dataassinatura}}': dataassinatura,
         '{{nomeassinatura}}': nomeassinatura,
-        '{{nomeassinatura2}}': nomeassinatura2
     }
 
     # Abre o modelo
-    doc = Document('contratolocacaoresidencialsemfiador.docx')
+    doc = Document('declaracaodeenderecosimples.docx')
 
     # Substitui nos parágrafos principais
     substituir_campos(doc.paragraphs, campos)

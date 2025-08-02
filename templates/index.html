@@ -3,48 +3,26 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Gerador de Contrato de Locação</title>
+    <title>GERADOR DE DECLARAÇÃO DE ENDEREÇO</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 
 </head>
 
 <body>
-    <h1>GERADOR DE CONTRATO DE LOCAÇÃO</h1>
+    <h1>GERADOR DE DECLARAÇÃO DE ENDEREÇO</h1>
     <form action="/gerar" method="post">
         <fieldset>
-            <legend>LOCADOR</legend>
+            <legend>DONO DA CASA</legend>
             <label>Nome:</label>
             <input type="text" name="nome" placeholder="Ex.: Jose Roberto Carvalho" required>
-            <label>Estado Civil:</label>
-            <input type="text" name="estadocivil" placeholder="Ex.: solteiro" required>
-            <label>Profissão:</label>
-            <input type="text" name="profissao" placeholder="Ex.: aposentado" required>
-            <label>RG:</label>
-            <input type="text" name="rg" placeholder="Ex.: 55.555.555-5" required>
             <label>CPF:</label>
             <input type="text" name="cpf" placeholder="Ex.: 111.111.111-11" required>
-            <label>Rua:</label>
-            <input type="text" name="rua" placeholder="Ex.: Valverde" required>
-            <label>Número:</label>
-            <input type="text" name="numero" placeholder="Ex.: 32" required>
-            <label>Bairro:</label>
-            <input type="text" name="bairro" placeholder="Ex.: Horizontal" required>
-            <label>CEP:</label>
-            <input type="text" name="cep" placeholder="Ex.: 15440-000" required>
-            <label>Cidade/UF:</label>
-            <input type="text" name="cidade" placeholder="Ex.: Nova Granada/SP" required>
         </fieldset>
 
         <fieldset>
-            <legend>LOCATÁRIO</legend>
+            <legend>PESSOA QUE VAI JUNTO NA CASA</legend>
             <label>Nome:</label>
             <input type="text" name="nome2" placeholder="Ex.: Jose Roberto Carvalho" required>
-            <label>Estado Civil:</label>
-            <input type="text" name="estadocivil2" placeholder="Ex.: solteiro" required>
-            <label>Profissão:</label>
-            <input type="text" name="profissao2" placeholder="Ex.: aposentado" required>
-            <label>RG:</label>
-            <input type="text" name="rg2" placeholder="Ex.: 55.555.555-5" required>
             <label>CPF:</label>
             <input type="text" name="cpf2" placeholder="Ex.: 111.111.111-11" required>
             <label>Rua:</label>
@@ -53,56 +31,20 @@
             <input type="text" name="numero2" placeholder="Ex.: 32" required>
             <label>Bairro:</label>
             <input type="text" name="bairro2" placeholder="Ex.: Horizontal" required>
-            <label>CEP:</label>
-            <input type="text" name="cep2" placeholder="Ex.: 15440-000" required>
             <label>Cidade/UF:</label>
             <input type="text" name="cidade2" placeholder="Ex.: Nova Granada/SP" required>
         </fieldset>
         <fieldset>
-            <legend>IMÓVEL LOCADO</legend>
-            <label>Rua:</label>
-            <input type="text" name="rualocacao" placeholder="Ex.: Valverde" required>
-            <label>Número:</label>
-            <input type="text" name="numerolocacao" placeholder="Ex.: 32" required>
-            <label>Bairro:</label>
-            <input type="text" name="bairrolocacao" placeholder="Ex.: Mizael" required>
-            <label>CEP:</label>
-            <input type="text" name="ceplocacao" placeholder="Ex.: 15440-000" required>
-            <label>Cidade/UF:</label>
-            <input type="text" name="cidadelocacao" placeholder="Ex.: Nova Granada/SP" required>
-        </fieldset>
-
-        <fieldset>
-            <legend>DADOS DO CONTRATO</legend>
-            <label>Preço (R$):</label>
-            <input type="text" name="preco" placeholder="Ex.: 500,00" required>
-            <label>Preço por extenso:</label>
-            <input type="text" name="precoextenso" placeholder="Ex.: Quinhentos reais" required>
-            <label>Dia do pagamento (número):</label>
-            <input type="text" name="diadopagamento" placeholder="Ex.: 05" required>
-            <label>Início da locação (data):</label>
-            <input type="text" name="niciodalocacao" placeholder="Ex.: 15 de setembro de 2023" required>
-            <label>Duração da locação (meses):</label>
-            <input type="text" name="duracaolocacao" placeholder="Ex.: 12" required>
-            <label>Duração por extenso:</label>
-            <input type="text" name="duracaoextenso" placeholder="Ex.: Doze" required>
-            <label>Fim da locação (data):</label>
-            <input type="text" name="fimdalocacao" placeholder="15 de setembro de 2024" required>
-        </fieldset>
-
-        <fieldset>
             <legend>ASSINATURA</legend>
-            <label>Cidaade da assinatura:</label>
+            <label>Cidade da assinatura:</label>
             <input type="text" name="cidadeassinatura" placeholder="Ex.: Nova Granada/SP" required>
             <label>Data da assinatura:</label>
             <input type="text" name="dataassinatura" placeholder="Ex.: 15 de setembro de 2023" required>
-            <label>Nome do locador para assinatura:</label>
+            <label>Nome do dono da casa:</label>
             <input type="text" name="nomeassinatura" placeholder="Ex.: Antonio Alves dos Santos" required>
-            <label>Nome do locatário para assinatura:</label>
-            <input type="text" name="nomeassinatura2" placeholder="Ex.: Jose Roberto Carvalho" required>
         </fieldset>
 
-        <button type="submit">GERAR CONTRATO</button>
+        <button type="submit">GERAR DECLARAÇÃO</button>
     </form>
 </body>
 
